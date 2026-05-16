@@ -1,0 +1,19 @@
+{
+  "short_name": "HealthGuard",
+  "name": "HealthGuard — Protecting Communities, One Report at a Time",
+  "description": "Smart Community Health Monitoring and Early Warning System for Water-Borne Diseases",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1d4ed8",
+  "background_color": "#f0f9ff",
+  "orientation": "portrait-primary",
+  "categories": ["health", "medical", "utilities"],
+  "lang": "en"
+}

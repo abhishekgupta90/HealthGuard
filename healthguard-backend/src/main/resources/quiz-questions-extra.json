@@ -1,0 +1,242 @@
+[
+  {
+    "questionId": "q21",
+    "question": "Which pathogen causes Typhoid fever?",
+    "options": ["Vibrio cholerae", "Salmonella typhi", "E. coli O157", "Shigella dysenteriae"],
+    "correctAnswer": "Salmonella typhi",
+    "explanation": "Typhoid fever is caused by the bacterium Salmonella enterica serotype Typhi (S. typhi).",
+    "category": "disease"
+  },
+  {
+    "questionId": "q22",
+    "question": "What is the incubation period for Cholera?",
+    "options": ["A few hours to 5 days", "1–2 weeks", "3–4 weeks", "2–3 months"],
+    "correctAnswer": "A few hours to 5 days",
+    "explanation": "Cholera symptoms typically appear within 12 hours to 5 days after exposure to contaminated water or food.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q23",
+    "question": "Which vitamin deficiency is associated with jaundice in newborns?",
+    "options": ["Vitamin A", "Vitamin B12", "Vitamin K", "Vitamin D"],
+    "correctAnswer": "Vitamin K",
+    "explanation": "Vitamin K deficiency can impair liver function and contribute to bleeding and jaundice in newborns.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q24",
+    "question": "What is the most effective individual measure to prevent waterborne diseases?",
+    "options": ["Taking antibiotics regularly", "Drinking only boiled or treated water", "Avoiding outdoor activities", "Taking vitamin supplements"],
+    "correctAnswer": "Drinking only boiled or treated water",
+    "explanation": "Boiling or chemically treating water before drinking is the single most effective personal prevention measure.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q25",
+    "question": "Amoebiasis is caused by:",
+    "options": ["Bacteria", "Virus", "Protozoa", "Fungi"],
+    "correctAnswer": "Protozoa",
+    "explanation": "Amoebiasis is caused by Entamoeba histolytica, a protozoan parasite spread through contaminated water and food.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q26",
+    "question": "What is the WHO recommended maximum TDS (Total Dissolved Solids) for drinking water?",
+    "options": ["100 mg/L", "300 mg/L", "500 mg/L", "1000 mg/L"],
+    "correctAnswer": "500 mg/L",
+    "explanation": "WHO recommends TDS levels below 500 mg/L for drinking water, though up to 1000 mg/L may be acceptable.",
+    "category": "water_quality"
+  },
+  {
+    "questionId": "q27",
+    "question": "Which disinfection method is most effective against Cryptosporidium in water?",
+    "options": ["Chlorination", "UV treatment", "Boiling", "Both boiling and UV treatment"],
+    "correctAnswer": "Both boiling and UV treatment",
+    "explanation": "Cryptosporidium is resistant to chlorine. Boiling and UV radiation are the most effective treatments against it.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q28",
+    "question": "The Hepatitis A virus is primarily transmitted through:",
+    "options": ["Blood transfusion", "Sexual contact", "Contaminated food and water", "Airborne droplets"],
+    "correctAnswer": "Contaminated food and water",
+    "explanation": "Hepatitis A is a waterborne disease primarily spread through the fecal-oral route via contaminated food or water.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q29",
+    "question": "What does ORS stand for and what is it used for?",
+    "options": ["Oral Rehydration Solution — prevents dehydration", "Oral Recovery System — treats infection", "Optimal Rest Schedule — for recovery", "Organic Rinse Solution — purifies water"],
+    "correctAnswer": "Oral Rehydration Solution — prevents dehydration",
+    "explanation": "ORS replaces fluids and electrolytes lost during diarrheal illness, preventing life-threatening dehydration.",
+    "category": "treatment"
+  },
+  {
+    "questionId": "q30",
+    "question": "Which season sees the highest incidence of waterborne diseases in India?",
+    "options": ["Winter", "Summer", "Monsoon", "Spring"],
+    "correctAnswer": "Monsoon",
+    "explanation": "Monsoon season causes flooding and sewage overflow into water supplies, dramatically increasing waterborne disease risk.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q31",
+    "question": "Giardiasis is characterized by:",
+    "options": ["High fever and rash", "Greasy, foul-smelling diarrhea", "Blood in urine", "Severe joint pain"],
+    "correctAnswer": "Greasy, foul-smelling diarrhea",
+    "explanation": "Giardia infection typically causes persistent diarrhea with greasy, malodorous stools, bloating and abdominal cramps.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q32",
+    "question": "What is a 'boil water advisory'?",
+    "options": ["A suggestion to boil all cooking water", "An official warning that tap water may be contaminated and must be boiled before drinking", "Instructions for purifying water with chemicals", "A recommendation to buy bottled water"],
+    "correctAnswer": "An official warning that tap water may be contaminated and must be boiled before drinking",
+    "explanation": "A boil water advisory is an official public health notice issued when water supply is at risk of contamination.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q33",
+    "question": "Which water treatment chemical is most commonly used at municipal water treatment plants?",
+    "options": ["Fluoride", "Chlorine", "Iodine", "Bromine"],
+    "correctAnswer": "Chlorine",
+    "explanation": "Chlorine (as chlorine gas, sodium hypochlorite, or calcium hypochlorite) is the most widely used water disinfectant worldwide.",
+    "category": "water_quality"
+  },
+  {
+    "questionId": "q34",
+    "question": "What percentage of global diseases are caused by unsafe water and poor sanitation?",
+    "options": ["Around 10%", "Around 20%", "Around 50%", "Around 80%"],
+    "correctAnswer": "Around 80%",
+    "explanation": "WHO estimates that around 80% of all disease in developing countries is associated with unsafe water and poor sanitation.",
+    "category": "general"
+  },
+  {
+    "questionId": "q35",
+    "question": "The Rose-Waler spot test is used to diagnose:",
+    "options": ["Cholera", "Typhoid", "Dysentery", "Malaria"],
+    "correctAnswer": "Typhoid",
+    "explanation": "Rose spots (rose-colored spots on the trunk) are a characteristic sign of typhoid fever caused by S. typhi.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q36",
+    "question": "Which of the following is NOT a symptom of Dysentery?",
+    "options": ["Bloody stools", "Abdominal cramps", "Mucus in stool", "Yellow skin"],
+    "correctAnswer": "Yellow skin",
+    "explanation": "Yellow skin (jaundice) is associated with liver disease, not dysentery. Dysentery causes bloody stools, cramps and mucus.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q37",
+    "question": "Rotavirus is a leading cause of severe diarrhea in:",
+    "options": ["Adults over 60", "Children under 5", "Pregnant women", "Teenagers"],
+    "correctAnswer": "Children under 5",
+    "explanation": "Rotavirus is the most common cause of severe diarrhea and dehydration in children under 5 years globally.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q38",
+    "question": "What is the minimum safe distance between a latrine and a drinking water source?",
+    "options": ["5 meters", "10 meters", "30 meters", "100 meters"],
+    "correctAnswer": "30 meters",
+    "explanation": "WHO recommends at least 30 meters between latrines and water sources to prevent contamination through soil seepage.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q39",
+    "question": "Which test is used to detect fecal contamination in drinking water?",
+    "options": ["pH test", "Turbidity test", "Coliform bacteria test", "TDS test"],
+    "correctAnswer": "Coliform bacteria test",
+    "explanation": "Testing for coliform bacteria (E. coli) is the standard method to detect fecal contamination in drinking water.",
+    "category": "water_quality"
+  },
+  {
+    "questionId": "q40",
+    "question": "Leptospirosis is primarily spread through:",
+    "options": ["Mosquito bites", "Contact with water contaminated by animal urine", "Person-to-person contact", "Eating undercooked meat"],
+    "correctAnswer": "Contact with water contaminated by animal urine",
+    "explanation": "Leptospirosis is caused by Leptospira bacteria found in water contaminated with infected animal (especially rat) urine.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q41",
+    "question": "What is the correct sequence for handwashing according to WHO?",
+    "options": ["Wet → Soap → Rinse → Dry", "Soap → Wet → Rub → Rinse → Dry", "Wet → Soap → Rub → Rinse → Dry", "Rinse → Soap → Wet → Dry"],
+    "correctAnswer": "Wet → Soap → Rub → Rinse → Dry",
+    "explanation": "WHO recommends: wet hands, apply soap, rub for 20+ seconds covering all surfaces, rinse under clean water, dry with clean cloth.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q42",
+    "question": "Which community-level intervention has the greatest impact on reducing waterborne diseases?",
+    "options": ["Distributing bottled water", "Piped treated water supply with proper sanitation", "Free antibiotic distribution", "Building hospitals"],
+    "correctAnswer": "Piped treated water supply with proper sanitation",
+    "explanation": "Access to safe piped water and adequate sanitation (WASH) is the single greatest public health intervention for waterborne diseases.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q43",
+    "question": "Schistosomiasis is caused by:",
+    "options": ["Bacteria living in soil", "Parasitic flatworms in freshwater", "A virus in groundwater", "Chemicals in river water"],
+    "correctAnswer": "Parasitic flatworms in freshwater",
+    "explanation": "Schistosomiasis is caused by parasitic Schistosoma flatworms that live in freshwater snails and can penetrate human skin.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q44",
+    "question": "The Widal test is used to diagnose:",
+    "options": ["Cholera", "Malaria", "Typhoid fever", "Hepatitis B"],
+    "correctAnswer": "Typhoid fever",
+    "explanation": "The Widal test detects antibodies against S. typhi antigens and is commonly used to diagnose typhoid fever.",
+    "category": "disease"
+  },
+  {
+    "questionId": "q45",
+    "question": "Which storage method best maintains water quality at home?",
+    "options": ["Open buckets", "Clay pots in sunlight", "Covered clean containers in a cool place", "Plastic bottles left outdoors"],
+    "correctAnswer": "Covered clean containers in a cool place",
+    "explanation": "Covering storage containers prevents re-contamination. Cool, dark storage slows bacterial growth and preserves water quality.",
+    "category": "prevention"
+  },
+  {
+    "questionId": "q46",
+    "question": "What is the primary role of a community health worker in disease surveillance?",
+    "options": ["Prescribing antibiotics", "Reporting unusual disease patterns and cases to health authorities", "Performing surgery", "Running laboratory tests"],
+    "correctAnswer": "Reporting unusual disease patterns and cases to health authorities",
+    "explanation": "Community health workers are the frontline of disease surveillance, detecting and reporting outbreaks before they escalate.",
+    "category": "general"
+  },
+  {
+    "questionId": "q47",
+    "question": "Typhoid Mary was historically significant because she was:",
+    "options": ["The first person to survive typhoid", "An asymptomatic carrier who unknowingly spread typhoid to many people", "The person who discovered the typhoid vaccine", "A nurse who treated typhoid patients"],
+    "correctAnswer": "An asymptomatic carrier who unknowingly spread typhoid to many people",
+    "explanation": "Mary Mallon was a cook who carried and spread typhoid without being sick herself — a famous example of an asymptomatic carrier.",
+    "category": "general"
+  },
+  {
+    "questionId": "q48",
+    "question": "What does 'endemic disease' mean?",
+    "options": ["A disease that has been eradicated", "A disease constantly present at a predictable level in a specific area", "A disease that spreads worldwide", "A new disease with no known cure"],
+    "correctAnswer": "A disease constantly present at a predictable level in a specific area",
+    "explanation": "An endemic disease is one regularly found among particular people or in a certain area — like malaria in tropical regions.",
+    "category": "general"
+  },
+  {
+    "questionId": "q49",
+    "question": "The R0 (basic reproduction number) of a disease represents:",
+    "options": ["The fatality rate", "How many people one infected person will spread the disease to in a susceptible population", "The incubation period", "The percentage of people immune to the disease"],
+    "correctAnswer": "How many people one infected person will spread the disease to in a susceptible population",
+    "explanation": "R0 (R-naught) is the average number of new infections caused by one infected person. R0 > 1 means the disease will spread.",
+    "category": "general"
+  },
+  {
+    "questionId": "q50",
+    "question": "Which of the following is a DIRECT way HealthGuard helps prevent disease outbreaks?",
+    "options": ["It cures existing infections", "It enables early detection by tracking community reports and triggering timely alerts", "It provides free medicines to patients", "It replaces hospital treatment"],
+    "correctAnswer": "It enables early detection by tracking community reports and triggering timely alerts",
+    "explanation": "HealthGuard uses community reporting + ML prediction to detect outbreak patterns early, enabling authorities to act before they escalate.",
+    "category": "general"
+  }
+]

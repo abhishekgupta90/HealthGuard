@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1d4ed8" />
+    <meta name="description"
+      content="HealthGuard — Smart Community Health Monitoring and Early Warning System for Water-Borne Diseases. Protecting Communities, One Report at a Time." />
+    <meta name="keywords" content="health monitoring, water quality, disease reporting, community health, HealthGuard" />
+    <meta property="og:title" content="HealthGuard" />
+    <meta property="og:description" content="Protecting Communities, One Report at a Time" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://healthguard.in" />
+
+    <!-- Favicon emoji -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- Preconnect fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <title>HealthGuard — Protecting Communities, One Report at a Time</title>
+
+    <style>
+      /* Initial loading screen */
+      #initial-loader {
+        position: fixed; inset: 0;
+        display: flex; flex-direction: column;
+        align-items: center; justify-content: center;
+        background: linear-gradient(135deg, #1d4ed8, #16a34a);
+        z-index: 9999;
+        transition: opacity 0.5s;
+      }
+      #initial-loader.hidden { opacity: 0; pointer-events: none; }
+      #initial-loader .logo { font-size: 64px; margin-bottom: 16px; animation: pulse 1.5s infinite; }
+      #initial-loader h1 { color: white; font-family: system-ui; font-size: 28px; margin: 0; }
+      #initial-loader p { color: rgba(255,255,255,0.8); font-family: system-ui; font-size: 14px; margin-top: 8px; }
+      #initial-loader .spinner {
+        margin-top: 24px; width: 32px; height: 32px; border: 3px solid rgba(255,255,255,0.3);
+        border-top-color: white; border-radius: 50%; animation: spin 0.8s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    </style>
+  </head>
+  <body>
+    <!-- Initial loading screen (shown before React hydrates) -->
+    <div id="initial-loader">
+      <div class="logo">🏥</div>
+      <h1>HealthGuard</h1>
+      <p>Protecting Communities, One Report at a Time</p>
+      <div class="spinner"></div>
+    </div>
+
+    <noscript>You need to enable JavaScript to run HealthGuard.</noscript>
+    <div id="root"></div>
+
+    <script>
+      // Hide loader once React mounts
+      document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(function() {
+          var loader = document.getElementById('initial-loader');
+          if (loader) { loader.classList.add('hidden'); setTimeout(() => loader.remove(), 500); }
+        }, 800);
+      });
+    </script>
+  </body>
+</html>
